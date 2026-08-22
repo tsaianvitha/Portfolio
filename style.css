@@ -227,6 +227,14 @@ p {
     scroll-margin-top: 90px;
 }
 
+#about {
+    scroll-margin-top: 140px;
+}
+
+#skills {
+    min-height: 100vh;
+}
+
 .section-content {
     max-width: 1200px;
     margin: 0 auto;
@@ -510,6 +518,10 @@ footer {
 
     .section {
         padding: 3rem 4%;
+    }
+
+    #skills {
+        min-height: auto;
     }
 }
 
