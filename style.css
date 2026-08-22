@@ -228,7 +228,8 @@ p {
 }
 
 #about {
-    scroll-margin-top: 140px;
+    scroll-margin-top: 95px;
+    padding-top: 2rem;
 }
 
 #skills {
@@ -246,10 +247,18 @@ p {
     text-align: center;
 }
 
+#about .section-title {
+    margin-bottom: 1.5rem;
+}
+
 .subsection-title {
     font-size: 1.8rem;
     margin: 3rem 0 1.5rem;
     color: var(--accent-1);
+}
+
+#about .subsection-title {
+    margin: 1.5rem 0 1rem;
 }
 
 .glass-card {
@@ -266,6 +275,10 @@ p {
 .glass-card:hover {
     transform: translateY(-10px);
     box-shadow: 0 15px 40px rgba(79, 70, 229, 0.15);
+}
+
+#about .glass-card.full-width {
+    margin-bottom: 1rem !important;
 }
 
 .about-grid,
